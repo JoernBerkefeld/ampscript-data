@@ -533,7 +533,7 @@ export const DATA_EXTENSION_FUNCTIONS = [
         maxArgs: INF,
         category: 'Data Extension',
         description:
-            'Returns a single field value from the first matching row in a data extension. A no-match returns an empty string.',
+            'Returns a single field value from the first matching row in a data extension. When no row matches, the result prints as empty and Empty() is true, but it is not equal to an empty string; test it with Empty().',
         params: [
             {
                 name: 'dataObject',
